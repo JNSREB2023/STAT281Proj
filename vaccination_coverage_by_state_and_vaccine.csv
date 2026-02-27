@@ -1,0 +1,554 @@
+Geography,Vaccine/Sample,Dose,Geography Type,Survey Year,Dimension Type,Dimension,Estimate (%),95% CI (%),Sample Size
+Alabama,HPV,147,147,147,147,147,147,147,147
+Alabama,Tetanus,64,64,64,64,64,64,64,64
+Alabama,Varicella,85,85,85,85,85,85,85,85
+Alabama,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Alabama,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Alabama,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Alabama,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Alaska,HPV,151,151,151,151,151,151,151,151
+Alaska,Tetanus,65,65,65,65,65,65,65,65
+Alaska,Varicella,85,85,85,85,85,85,85,85
+Alaska,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Alaska,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Alaska,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Alaska,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Arizona,HPV,154,154,154,154,154,154,154,154
+Arizona,Tetanus,65,65,65,65,65,65,65,65
+Arizona,Varicella,85,85,85,85,85,84,84,84
+Arizona,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Arizona,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Arizona,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Arizona,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Arkansas,HPV,145,145,145,145,145,145,145,145
+Arkansas,Tetanus,65,65,65,65,65,65,65,65
+Arkansas,Varicella,85,85,85,85,85,85,85,85
+Arkansas,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Arkansas,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Arkansas,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Arkansas,≥3 Doses HepB,0,17,17,17,17,17,17,17
+California,HPV,154,154,154,154,154,154,154,154
+California,Tetanus,64,64,64,64,64,64,64,64
+California,Varicella,83,83,83,83,83,83,83,83
+California,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+California,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+California,≥2 Doses MMR,0,17,17,17,17,17,17,17
+California,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Colorado,HPV,150,150,150,150,150,150,150,150
+Colorado,Tetanus,64,64,64,64,64,64,64,64
+Colorado,Varicella,85,85,85,85,85,85,85,85
+Colorado,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Colorado,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Colorado,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Colorado,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Connecticut,HPV,156,156,156,156,156,156,156,156
+Connecticut,Tetanus,65,65,65,65,65,65,65,65
+Connecticut,Varicella,82,82,82,82,82,81,81,81
+Connecticut,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Connecticut,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Connecticut,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Connecticut,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Delaware,HPV,155,155,155,155,155,155,155,155
+Delaware,Tetanus,64,64,64,64,64,64,64,64
+Delaware,Varicella,83,83,83,83,83,83,83,83
+Delaware,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Delaware,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Delaware,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Delaware,≥3 Doses HepB,0,17,17,17,17,17,17,17
+District of Columbia,HPV,147,147,147,147,147,147,147,147
+District of Columbia,Tetanus,62,62,62,62,62,62,62,62
+District of Columbia,Varicella,82,82,82,82,82,81,81,81
+District of Columbia,≥1 Dose MenACWY,0,45,45,45,45,45,45,45
+District of Columbia,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+District of Columbia,≥2 Doses MMR,0,17,17,17,17,17,17,17
+District of Columbia,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Florida,HPV,152,152,152,152,152,152,152,152
+Florida,Tetanus,65,65,65,65,65,65,65,65
+Florida,Varicella,82,82,82,82,82,82,82,82
+Florida,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Florida,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Florida,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Florida,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Georgia,HPV,152,152,152,152,152,152,152,152
+Georgia,Tetanus,65,65,65,65,65,65,65,65
+Georgia,Varicella,81,81,81,81,81,81,81,81
+Georgia,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Georgia,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Georgia,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Georgia,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Guam,HPV,89,89,89,89,89,88,88,88
+Guam,Tetanus,33,33,33,33,33,33,33,33
+Guam,Varicella,55,55,55,55,55,55,55,55
+Guam,≥1 Dose MenACWY,0,22,22,22,22,22,22,22
+Guam,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Guam,≥2 Doses MMR,0,11,11,11,11,11,11,11
+Guam,≥3 Doses HepB,0,11,11,11,11,11,11,11
+Hawaii,HPV,151,151,151,151,151,151,151,151
+Hawaii,Tetanus,63,63,63,63,63,63,63,63
+Hawaii,Varicella,85,85,85,85,85,85,85,85
+Hawaii,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+Hawaii,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Hawaii,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Hawaii,≥3 Doses HepB,0,17,17,17,17,17,17,17
+IL-City of Chicago,HPV,144,144,144,144,144,144,144,144
+IL-City of Chicago,Tetanus,61,61,61,61,61,61,61,61
+IL-City of Chicago,Varicella,81,81,81,81,81,81,81,81
+IL-City of Chicago,≥1 Dose MenACWY,0,44,44,44,44,44,44,44
+IL-City of Chicago,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+IL-City of Chicago,≥2 Doses MMR,0,17,17,17,17,17,17,17
+IL-City of Chicago,≥3 Doses HepB,0,17,17,17,17,17,17,17
+IL-Rest of state,HPV,149,149,149,149,149,149,149,149
+IL-Rest of state,Tetanus,65,65,65,65,65,65,65,65
+IL-Rest of state,Varicella,85,85,85,85,85,85,85,85
+IL-Rest of state,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+IL-Rest of state,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+IL-Rest of state,≥2 Doses MMR,0,17,17,17,17,17,17,17
+IL-Rest of state,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Idaho,HPV,147,147,147,147,147,147,147,147
+Idaho,Tetanus,64,64,64,64,64,64,64,64
+Idaho,Varicella,83,83,83,83,83,82,82,82
+Idaho,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Idaho,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Idaho,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Idaho,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Illinois,HPV,154,154,154,154,154,154,154,154
+Illinois,Tetanus,65,65,65,65,65,65,65,65
+Illinois,Varicella,85,85,85,85,85,85,85,85
+Illinois,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Illinois,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Illinois,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Illinois,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Indiana,HPV,152,152,152,152,152,152,152,152
+Indiana,Tetanus,65,65,65,65,65,65,65,65
+Indiana,Varicella,85,85,85,85,85,85,85,85
+Indiana,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Indiana,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Indiana,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Indiana,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Iowa,HPV,151,151,151,151,151,151,151,151
+Iowa,Tetanus,64,64,64,64,64,64,64,64
+Iowa,Varicella,84,84,84,84,84,84,84,84
+Iowa,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Iowa,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Iowa,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Iowa,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Kansas,HPV,150,150,150,150,150,150,150,150
+Kansas,Tetanus,65,65,65,65,65,65,65,65
+Kansas,Varicella,84,84,84,84,84,84,84,84
+Kansas,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Kansas,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Kansas,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Kansas,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Kentucky,HPV,147,147,147,147,147,147,147,147
+Kentucky,Tetanus,65,65,65,65,65,65,65,65
+Kentucky,Varicella,84,84,84,84,84,84,84,84
+Kentucky,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Kentucky,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Kentucky,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Kentucky,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Louisiana,HPV,154,154,154,154,154,154,154,154
+Louisiana,Tetanus,65,65,65,65,65,65,65,65
+Louisiana,Varicella,85,85,85,85,85,85,85,85
+Louisiana,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Louisiana,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Louisiana,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Louisiana,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Maine,HPV,152,152,152,152,152,152,152,152
+Maine,Tetanus,64,64,64,64,64,64,64,64
+Maine,Varicella,85,85,85,85,85,85,85,85
+Maine,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Maine,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Maine,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Maine,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Maryland,HPV,152,152,152,152,152,152,152,152
+Maryland,Tetanus,65,65,65,65,65,65,65,65
+Maryland,Varicella,83,83,83,83,83,83,83,83
+Maryland,≥1 Dose MenACWY,0,48,48,48,48,48,47,48
+Maryland,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Maryland,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Maryland,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Massachusetts,HPV,149,149,149,149,149,149,149,149
+Massachusetts,Tetanus,63,63,63,63,63,63,63,63
+Massachusetts,Varicella,84,84,84,84,84,84,83,84
+Massachusetts,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+Massachusetts,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Massachusetts,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Massachusetts,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Michigan,HPV,149,149,149,149,149,149,149,149
+Michigan,Tetanus,65,65,65,65,65,65,65,65
+Michigan,Varicella,83,83,83,83,83,82,82,82
+Michigan,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Michigan,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Michigan,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Michigan,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Minnesota,HPV,148,148,148,148,148,148,148,148
+Minnesota,Tetanus,64,64,64,64,64,64,64,64
+Minnesota,Varicella,84,84,84,84,84,84,84,84
+Minnesota,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Minnesota,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Minnesota,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Minnesota,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Mississippi,HPV,144,144,144,144,144,144,144,144
+Mississippi,Tetanus,65,65,65,65,65,65,65,65
+Mississippi,Varicella,82,82,82,82,82,82,82,82
+Mississippi,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Mississippi,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Mississippi,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Mississippi,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Missouri,HPV,148,148,148,148,148,148,148,148
+Missouri,Tetanus,65,65,65,65,65,65,65,65
+Missouri,Varicella,84,84,84,84,84,83,83,83
+Missouri,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Missouri,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Missouri,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Missouri,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Montana,HPV,147,147,147,147,147,147,147,147
+Montana,Tetanus,63,63,63,63,63,63,63,63
+Montana,Varicella,84,84,84,84,84,84,84,84
+Montana,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+Montana,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Montana,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Montana,≥3 Doses HepB,0,17,17,17,17,17,17,17
+NY-City of New York,HPV,147,147,147,147,147,147,147,147
+NY-City of New York,Tetanus,62,62,62,62,62,62,62,62
+NY-City of New York,Varicella,83,83,83,83,83,83,83,83
+NY-City of New York,≥1 Dose MenACWY,0,45,45,45,45,45,45,45
+NY-City of New York,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+NY-City of New York,≥2 Doses MMR,0,17,17,17,17,17,17,17
+NY-City of New York,≥3 Doses HepB,0,17,17,17,17,17,17,17
+NY-Rest of state,HPV,148,148,148,148,148,148,148,148
+NY-Rest of state,Tetanus,64,64,64,64,64,64,64,64
+NY-Rest of state,Varicella,85,85,85,85,85,85,85,85
+NY-Rest of state,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+NY-Rest of state,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+NY-Rest of state,≥2 Doses MMR,0,17,17,17,17,17,17,17
+NY-Rest of state,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Nebraska,HPV,155,155,155,155,155,155,155,155
+Nebraska,Tetanus,65,65,65,65,65,65,65,65
+Nebraska,Varicella,85,85,85,85,85,85,85,85
+Nebraska,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Nebraska,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Nebraska,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Nebraska,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Nevada,HPV,149,149,149,149,149,149,149,149
+Nevada,Tetanus,65,65,65,65,65,65,65,65
+Nevada,Varicella,84,84,84,84,84,84,84,84
+Nevada,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Nevada,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Nevada,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Nevada,≥3 Doses HepB,0,17,17,17,17,17,17,17
+New Hampshire,HPV,150,150,150,150,150,150,150,150
+New Hampshire,Tetanus,64,64,64,64,64,64,64,64
+New Hampshire,Varicella,84,84,84,84,84,84,84,84
+New Hampshire,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+New Hampshire,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+New Hampshire,≥2 Doses MMR,0,17,17,17,17,17,17,17
+New Hampshire,≥3 Doses HepB,0,17,17,17,17,17,17,17
+New Jersey,HPV,150,150,150,150,150,150,150,150
+New Jersey,Tetanus,64,64,64,64,64,64,64,64
+New Jersey,Varicella,82,82,82,82,82,82,82,82
+New Jersey,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+New Jersey,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+New Jersey,≥2 Doses MMR,0,17,17,17,17,17,17,17
+New Jersey,≥3 Doses HepB,0,17,17,17,17,17,17,17
+New Mexico,HPV,152,152,152,152,152,152,152,152
+New Mexico,Tetanus,64,64,64,64,64,64,64,64
+New Mexico,Varicella,85,85,85,85,85,85,85,85
+New Mexico,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+New Mexico,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+New Mexico,≥2 Doses MMR,0,17,17,17,17,17,17,17
+New Mexico,≥3 Doses HepB,0,17,17,17,17,17,17,17
+New York,HPV,154,154,154,154,154,154,154,154
+New York,Tetanus,65,65,65,65,65,65,65,65
+New York,Varicella,85,85,85,85,85,85,85,85
+New York,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+New York,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+New York,≥2 Doses MMR,0,17,17,17,17,17,17,17
+New York,≥3 Doses HepB,0,17,17,17,17,17,17,17
+North Carolina,HPV,154,154,154,154,154,154,154,154
+North Carolina,Tetanus,65,65,65,65,65,65,65,65
+North Carolina,Varicella,85,85,85,85,85,85,85,85
+North Carolina,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+North Carolina,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+North Carolina,≥2 Doses MMR,0,17,17,17,17,17,17,17
+North Carolina,≥3 Doses HepB,0,17,17,17,17,17,17,17
+North Dakota,HPV,152,152,152,152,152,152,152,152
+North Dakota,Tetanus,65,65,65,65,65,65,65,65
+North Dakota,Varicella,84,84,84,84,84,84,84,84
+North Dakota,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+North Dakota,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+North Dakota,≥2 Doses MMR,0,17,17,17,17,17,17,17
+North Dakota,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Ohio,HPV,149,149,149,149,149,149,149,149
+Ohio,Tetanus,64,64,64,64,64,64,64,64
+Ohio,Varicella,83,83,83,83,83,83,83,83
+Ohio,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Ohio,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Ohio,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Ohio,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Oklahoma,HPV,155,155,155,155,155,155,155,155
+Oklahoma,Tetanus,65,65,65,65,65,65,65,65
+Oklahoma,Varicella,85,85,85,85,85,85,85,85
+Oklahoma,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Oklahoma,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Oklahoma,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Oklahoma,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Oregon,HPV,148,148,148,148,148,148,148,148
+Oregon,Tetanus,63,63,63,63,63,63,63,63
+Oregon,Varicella,85,85,85,85,85,85,85,85
+Oregon,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+Oregon,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Oregon,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Oregon,≥3 Doses HepB,0,17,17,17,17,17,17,17
+PA-Philadelphia,HPV,150,150,150,150,150,150,150,150
+PA-Philadelphia,Tetanus,63,63,63,63,63,63,63,63
+PA-Philadelphia,Varicella,83,83,83,83,83,83,83,83
+PA-Philadelphia,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+PA-Philadelphia,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+PA-Philadelphia,≥2 Doses MMR,0,17,17,17,17,17,17,17
+PA-Philadelphia,≥3 Doses HepB,0,17,17,17,17,17,17,17
+PA-Rest of state,HPV,152,152,152,152,152,152,152,152
+PA-Rest of state,Tetanus,65,65,65,65,65,65,65,65
+PA-Rest of state,Varicella,84,84,84,84,84,84,84,84
+PA-Rest of state,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+PA-Rest of state,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+PA-Rest of state,≥2 Doses MMR,0,17,17,17,17,17,17,17
+PA-Rest of state,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Pennsylvania,HPV,155,155,155,155,155,155,155,155
+Pennsylvania,Tetanus,65,65,65,65,65,65,65,65
+Pennsylvania,Varicella,85,85,85,85,85,85,85,85
+Pennsylvania,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Pennsylvania,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Pennsylvania,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Pennsylvania,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Puerto Rico,HPV,80,80,80,80,80,78,78,78
+Puerto Rico,Tetanus,27,27,27,27,27,27,27,27
+Puerto Rico,Varicella,40,40,40,40,40,39,39,39
+Puerto Rico,≥1 Dose MenACWY,0,18,18,18,18,18,18,18
+Puerto Rico,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Puerto Rico,≥2 Doses MMR,0,9,9,9,9,9,9,9
+Puerto Rico,≥3 Doses HepB,0,9,9,9,9,9,9,9
+Region 1,HPV,131,131,131,131,131,131,131,131
+Region 1,Tetanus,56,56,56,56,56,56,56,56
+Region 1,Varicella,93,93,93,93,93,93,93,93
+Region 1,≥1 Dose MenACWY,0,37,37,37,37,37,37,37
+Region 1,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 1,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 1,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 10,HPV,129,129,129,129,129,129,129,129
+Region 10,Tetanus,56,56,56,56,56,56,56,56
+Region 10,Varicella,91,91,91,91,91,91,91,91
+Region 10,≥1 Dose MenACWY,0,36,36,36,36,36,36,36
+Region 10,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 10,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 10,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 2,HPV,131,131,131,131,131,131,131,131
+Region 2,Tetanus,57,57,57,57,57,57,57,57
+Region 2,Varicella,91,91,91,91,91,91,91,91
+Region 2,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 2,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 2,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 2,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 3,HPV,132,132,132,132,132,132,132,132
+Region 3,Tetanus,57,57,57,57,57,57,57,57
+Region 3,Varicella,93,93,93,93,93,93,93,93
+Region 3,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 3,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 3,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 3,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 4,HPV,132,132,132,132,132,132,132,132
+Region 4,Tetanus,57,57,57,57,57,57,57,57
+Region 4,Varicella,93,93,93,93,93,93,93,93
+Region 4,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 4,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 4,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 4,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 5,HPV,132,132,132,132,132,132,132,132
+Region 5,Tetanus,57,57,57,57,57,57,57,57
+Region 5,Varicella,93,93,93,93,93,93,93,93
+Region 5,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 5,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 5,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 5,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 6,HPV,134,134,134,134,134,134,134,134
+Region 6,Tetanus,57,57,57,57,57,57,57,57
+Region 6,Varicella,91,91,91,91,91,91,91,91
+Region 6,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 6,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 6,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 6,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 7,HPV,131,131,131,131,131,131,131,131
+Region 7,Tetanus,57,57,57,57,57,57,57,57
+Region 7,Varicella,91,91,91,91,91,91,91,91
+Region 7,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 7,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 7,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 7,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 8,HPV,127,127,127,127,127,127,127,127
+Region 8,Tetanus,55,55,55,55,55,55,55,55
+Region 8,Varicella,90,90,90,90,90,90,90,90
+Region 8,≥1 Dose MenACWY,0,36,36,36,36,36,36,36
+Region 8,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 8,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 8,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Region 9,HPV,131,131,131,131,131,131,131,131
+Region 9,Tetanus,57,57,57,57,57,57,57,57
+Region 9,Varicella,93,93,93,93,93,93,93,93
+Region 9,≥1 Dose MenACWY,0,38,38,38,38,38,38,38
+Region 9,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Region 9,≥2 Doses MMR,0,19,19,19,19,19,19,19
+Region 9,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Rhode Island,HPV,155,155,155,155,155,155,155,155
+Rhode Island,Tetanus,64,64,64,64,64,64,64,64
+Rhode Island,Varicella,82,82,82,82,82,81,81,81
+Rhode Island,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Rhode Island,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Rhode Island,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Rhode Island,≥3 Doses HepB,0,17,17,17,17,17,17,17
+South Carolina,HPV,150,150,150,150,150,150,150,150
+South Carolina,Tetanus,65,65,65,65,65,65,65,65
+South Carolina,Varicella,81,81,81,81,81,81,81,81
+South Carolina,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+South Carolina,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+South Carolina,≥2 Doses MMR,0,17,17,17,17,17,17,17
+South Carolina,≥3 Doses HepB,0,17,17,17,17,17,17,17
+South Dakota,HPV,150,150,150,150,150,150,150,150
+South Dakota,Tetanus,64,64,64,64,64,64,64,64
+South Dakota,Varicella,81,81,81,81,81,81,81,81
+South Dakota,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+South Dakota,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+South Dakota,≥2 Doses MMR,0,17,17,17,17,17,17,17
+South Dakota,≥3 Doses HepB,0,17,17,17,17,17,17,17
+TX-Bexar County,HPV,150,150,150,150,150,150,150,150
+TX-Bexar County,Tetanus,64,64,64,64,64,64,64,64
+TX-Bexar County,Varicella,84,84,84,84,84,84,84,84
+TX-Bexar County,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+TX-Bexar County,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+TX-Bexar County,≥2 Doses MMR,0,17,17,17,17,17,17,17
+TX-Bexar County,≥3 Doses HepB,0,17,17,17,17,17,17,17
+TX-City of Houston,HPV,149,149,149,149,149,149,149,149
+TX-City of Houston,Tetanus,63,63,63,63,63,63,63,63
+TX-City of Houston,Varicella,82,82,82,82,82,82,82,82
+TX-City of Houston,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+TX-City of Houston,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+TX-City of Houston,≥2 Doses MMR,0,17,17,17,17,17,17,17
+TX-City of Houston,≥3 Doses HepB,0,17,17,17,17,17,17,17
+TX-Dallas County,HPV,46,46,46,46,46,35,35,35
+TX-Dallas County,Tetanus,21,21,21,21,21,18,18,18
+TX-Dallas County,Varicella,35,35,35,35,35,30,30,30
+TX-Dallas County,≥1 Dose MenACWY,0,14,14,14,14,12,12,12
+TX-Dallas County,≥2 Doses Hep A,0,1,1,1,1,0,0,0
+TX-Dallas County,≥2 Doses MMR,0,7,7,7,7,6,6,6
+TX-Dallas County,≥3 Doses HepB,0,7,7,7,7,6,6,6
+TX-El Paso County,HPV,65,65,65,65,65,54,54,54
+TX-El Paso County,Tetanus,27,27,27,27,27,24,24,24
+TX-El Paso County,Varicella,45,45,45,45,45,40,40,40
+TX-El Paso County,≥1 Dose MenACWY,0,18,18,18,18,16,16,16
+TX-El Paso County,≥2 Doses Hep A,0,1,1,1,1,0,0,0
+TX-El Paso County,≥2 Doses MMR,0,9,9,9,9,8,8,8
+TX-El Paso County,≥3 Doses HepB,0,9,9,9,9,8,8,8
+TX-Hidalgo County,HPV,26,26,26,26,26,17,17,17
+TX-Hidalgo County,Tetanus,9,9,9,9,9,6,6,6
+TX-Hidalgo County,Varicella,15,15,15,15,15,10,10,10
+TX-Hidalgo County,≥1 Dose MenACWY,0,6,6,6,6,4,4,4
+TX-Hidalgo County,≥2 Doses Hep A,0,1,1,1,1,0,0,0
+TX-Hidalgo County,≥2 Doses MMR,0,3,3,3,3,2,2,2
+TX-Hidalgo County,≥3 Doses HepB,0,3,3,3,3,2,2,2
+TX-Rest of state,HPV,153,153,153,153,153,153,153,153
+TX-Rest of state,Tetanus,65,65,65,65,65,65,65,65
+TX-Rest of state,Varicella,85,85,85,85,85,85,85,85
+TX-Rest of state,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+TX-Rest of state,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+TX-Rest of state,≥2 Doses MMR,0,17,17,17,17,17,17,17
+TX-Rest of state,≥3 Doses HepB,0,17,17,17,17,17,17,17
+TX-Tarrant County,HPV,17,17,17,17,17,8,8,8
+TX-Tarrant County,Tetanus,6,6,6,6,6,3,3,3
+TX-Tarrant County,Varicella,10,10,10,10,10,5,5,5
+TX-Tarrant County,≥1 Dose MenACWY,0,4,4,4,4,2,2,2
+TX-Tarrant County,≥2 Doses Hep A,0,1,1,1,1,0,0,0
+TX-Tarrant County,≥2 Doses MMR,0,2,2,2,2,1,1,1
+TX-Tarrant County,≥3 Doses HepB,0,2,2,2,2,1,1,1
+TX-Travis County,HPV,17,17,17,17,17,6,6,6
+TX-Travis County,Tetanus,6,6,6,6,6,3,3,3
+TX-Travis County,Varicella,10,10,10,10,10,5,5,5
+TX-Travis County,≥1 Dose MenACWY,0,4,4,4,4,2,2,2
+TX-Travis County,≥2 Doses Hep A,0,1,1,1,1,0,0,0
+TX-Travis County,≥2 Doses MMR,0,2,2,2,2,1,1,1
+TX-Travis County,≥3 Doses HepB,0,2,2,2,2,1,1,1
+Tennessee,HPV,147,147,147,147,147,147,147,147
+Tennessee,Tetanus,65,65,65,65,65,65,65,65
+Tennessee,Varicella,83,83,83,83,83,83,83,83
+Tennessee,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Tennessee,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Tennessee,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Tennessee,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Texas,HPV,157,157,157,157,157,157,157,157
+Texas,Tetanus,65,65,65,65,65,65,65,65
+Texas,Varicella,85,85,85,85,85,85,85,85
+Texas,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Texas,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Texas,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Texas,≥3 Doses HepB,0,17,17,17,17,17,17,17
+U.S. Virgin Islands,HPV,66,66,66,66,66,55,55,55
+U.S. Virgin Islands,Tetanus,33,33,33,33,33,30,30,30
+U.S. Virgin Islands,Varicella,52,52,52,52,52,47,47,47
+U.S. Virgin Islands,≥1 Dose MenACWY,0,22,22,22,22,20,20,20
+U.S. Virgin Islands,≥2 Doses Hep A,0,3,3,3,3,2,2,2
+U.S. Virgin Islands,≥2 Doses MMR,0,11,11,11,11,10,10,10
+U.S. Virgin Islands,≥3 Doses HepB,0,11,11,11,11,10,10,10
+United States,HPV,169,169,169,169,169,167,167,167
+United States,Tetanus,71,71,71,71,71,71,71,71
+United States,Varicella,95,95,95,95,95,95,95,95
+United States,≥1 Dose MenACWY,0,52,52,52,52,52,52,52
+United States,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+United States,≥2 Doses MMR,0,19,19,19,19,19,19,19
+United States,≥3 Doses HepB,0,19,19,19,19,19,19,19
+Utah,HPV,143,143,143,143,143,143,143,143
+Utah,Tetanus,64,64,64,64,64,64,64,64
+Utah,Varicella,84,84,84,84,84,84,84,84
+Utah,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Utah,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Utah,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Utah,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Vermont,HPV,150,150,150,150,150,150,150,150
+Vermont,Tetanus,63,63,63,63,63,63,63,63
+Vermont,Varicella,84,84,84,84,84,83,83,83
+Vermont,≥1 Dose MenACWY,0,46,46,46,46,46,46,46
+Vermont,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Vermont,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Vermont,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Virginia,HPV,150,150,150,150,150,150,150,150
+Virginia,Tetanus,65,65,65,65,65,65,65,65
+Virginia,Varicella,83,83,83,83,83,83,83,83
+Virginia,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+Virginia,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Virginia,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Virginia,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Washington,HPV,151,151,151,151,151,151,151,151
+Washington,Tetanus,64,64,64,64,64,64,64,64
+Washington,Varicella,85,85,85,85,85,84,84,84
+Washington,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Washington,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Washington,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Washington,≥3 Doses HepB,0,17,17,17,17,17,17,17
+West Virginia,HPV,153,153,153,153,153,153,153,153
+West Virginia,Tetanus,65,65,65,65,65,65,65,65
+West Virginia,Varicella,85,85,85,85,85,85,85,85
+West Virginia,≥1 Dose MenACWY,0,48,48,48,48,48,48,48
+West Virginia,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+West Virginia,≥2 Doses MMR,0,17,17,17,17,17,17,17
+West Virginia,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Wisconsin,HPV,149,149,149,149,149,149,149,149
+Wisconsin,Tetanus,64,64,64,64,64,64,64,64
+Wisconsin,Varicella,85,85,85,85,85,84,84,84
+Wisconsin,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Wisconsin,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Wisconsin,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Wisconsin,≥3 Doses HepB,0,17,17,17,17,17,17,17
+Wyoming,HPV,148,148,148,148,148,148,148,148
+Wyoming,Tetanus,64,64,64,64,64,64,64,64
+Wyoming,Varicella,85,85,85,85,85,85,85,85
+Wyoming,≥1 Dose MenACWY,0,47,47,47,47,47,47,47
+Wyoming,≥2 Doses Hep A,0,5,5,5,5,5,5,5
+Wyoming,≥2 Doses MMR,0,17,17,17,17,17,17,17
+Wyoming,≥3 Doses HepB,0,17,17,17,17,17,17,17

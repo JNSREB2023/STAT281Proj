@@ -1,0 +1,30 @@
+from playwright.sync_api import sync_playwright
+import pandas as pd
+
+# scrape https://files.epi.utah.gov/Utah%20measles%20dashboard.html table for county level data for 2024-2026
+with sync_playwright() as p:
+    browser = p.chromium.launch(headless=True)
+    page = browser.new_page()
+    page.goto("https://files.epi.utah.gov/Utah%20measles%20dashboard.html")
+    
+    # Wait for the table to load
+    page.wait_for_selector("table")
+    
+    # Extract table data
+    table_data = page.query_selector_all("table tr")
+    
+    # Process the table data into a list of dictionaries
+    data = []
+    headers = [header.inner_text() for header in table_data[0].query_selector_all("th")]
+    
+    for row in table_data[1:]:
+        cells = row.query_selector_all("td")
+        if len(cells) == len(headers):
+            data.append({headers[i]: cells[i].inner_text() for i in range(len(headers))})
+    
+    # Convert to DataFrame
+    data_scrape = pd.DataFrame(data)
+    print(data_scrape)
+    data_scrape.to_csv('measles_cases_county_2025-2026 .csv', index=False)
+    
+    browser.close()

@@ -1,0 +1,37 @@
+{
+  "chart": {
+    "title": "Measles cases in the United States",
+    "citation": "Public Health Reports (1919-1925); US Census Bureau (1945); Centers for Disease Control and Prevention (1994; 2026)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/number-of-measles-cases?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "United States"
+    ]
+  },
+  "columns": {
+    "Number of measles cases": {
+      "titleShort": "Number of measles cases",
+      "titleLong": "Number of measles cases",
+      "descriptionShort": "Reported number of measles cases. Data for 2026 is incomplete and includes reported cases up to 26 March 2026.",
+      "unit": "cases",
+      "timespan": "1919-2026",
+      "type": "Integer",
+      "owidVariableId": 1012620,
+      "shortName": "cases",
+      "lastUpdated": "2026-03-31",
+      "nextUpdate": "2026-04-07",
+      "citationShort": "Public Health Reports (1919-1925); US Census Bureau (1945); Centers for Disease Control and Prevention (1994; 2026) – processed by Our World in Data",
+      "citationLong": "Public Health Reports (1919-1925); US Census Bureau (1945); Centers for Disease Control and Prevention (1994; 2026) – processed by Our World in Data. “Number of measles cases” [dataset]. Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention, “Historical Measles Cases - United States”; Centers for Disease Control and Prevention (CDC), “CDC Yearly measles cases (1985-present)” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1012620.metadata.json"
+    },
+    "1012620-annotations": {
+      "titleShort": "1012620-annotations",
+      "titleLong": "1012620-annotations",
+      "type": "SeriesAnnotation",
+      "citationShort": " – processed by Our World in Data",
+      "citationLong": " – processed by Our World in Data. “1012620-annotations” [dataset].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/undefined.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-04-01",
+  "activeFilters": {}
+}
